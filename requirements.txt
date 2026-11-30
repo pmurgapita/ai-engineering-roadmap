@@ -1,0 +1,6 @@
+# Dependencias del curso.
+# torch se instala en su versión solo CPU (este servidor no tiene GPU), con el índice oficial de PyTorch:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# Sin ese índice, pip bajaría la versión con CUDA (varios GB de paquetes nvidia-*).
+numpy
+torch
